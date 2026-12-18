@@ -1,0 +1,3 @@
+# Project reflection
+
+This prototype demonstrates how an LLM can be used for structured information extraction while deterministic Python code remains responsible for validation, scoring, safety checks and persistence. The main engineering lessons are to keep model output constrained, validate it before use, distinguish event idempotency from customer identity, and test failure and safety paths. The current limitations are live channel ingestion, cross-channel identity resolution, external CRM/messaging/calendar integrations, comprehensive safety detection and measured model evaluation. The next iteration should focus on these gaps rather than presenting unimplemented integrations as completed features.
